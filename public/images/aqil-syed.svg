@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 450" fill="none">
+  <defs>
+    <radialGradient id="aqil-bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#F2F4F2" />
+      <stop offset="65%" stop-color="#E3E8E5" />
+      <stop offset="100%" stop-color="#D4DCD8" />
+    </radialGradient>
+    <linearGradient id="aqil-skin" x1="165" y1="108" x2="165" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DEAC8A" />
+      <stop offset="100%" stop-color="#C48F6C" />
+    </linearGradient>
+    <linearGradient id="aqil-neck" x1="165" y1="224" x2="165" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B47E5B" />
+      <stop offset="100%" stop-color="#CE9B78" />
+    </linearGradient>
+    <linearGradient id="aqil-suit" x1="165" y1="270" x2="165" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E304A" />
+      <stop offset="100%" stop-color="#142338" />
+    </linearGradient>
+    <linearGradient id="aqil-lapel" x1="120" y1="280" x2="205" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#263C5B" />
+      <stop offset="100%" stop-color="#182A43" />
+    </linearGradient>
+    <linearGradient id="aqil-knit" x1="165" y1="286" x2="165" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#276961" />
+      <stop offset="100%" stop-color="#1C4B47" />
+    </linearGradient>
+  </defs>
+
+  <rect width="330" height="450" fill="url(#aqil-bg)" />
+
+  <!-- Subtle architectural & neural accent lines -->
+  <g opacity="0.22">
+    <path d="M34 62 L92 106 L44 156 M228 40 L276 82 L240 128 M276 82 L310 66" stroke="#246E65" stroke-width="1.1" />
+    <circle cx="92" cy="106" r="2.7" fill="#246E65" />
+    <circle cx="34" cy="62" r="2.2" fill="#DBB568" />
+    <circle cx="276" cy="82" r="2.8" fill="#DBB568" />
+    <circle cx="240" cy="128" r="2.2" fill="#246E65" />
+  </g>
+
+  <!-- Shoulders & tailored charcoal-slate blazer -->
+  <path d="M24 450 C31 356 64 298 120 282 L165 294 L210 282 C266 298 299 356 306 450 Z" fill="url(#aqil-suit)" />
+
+  <!-- Refined deep teal knit crew-neck -->
+  <path d="M124 282 C136 300 194 300 206 282 L182 442 L148 442 Z" fill="url(#aqil-knit)" />
+
+  <!-- Neck & jaw shadow -->
+  <path d="M141 224 L141 284 C141 299 151 308 165 308 C179 308 189 299 189 284 L189 224 Z" fill="url(#aqil-neck)" />
+  <path d="M141 234 C150 248 180 248 189 234 L189 254 C174 263 156 263 141 254 Z" fill="#A36F4E" opacity="0.52" />
+
+  <!-- Knit collar rib -->
+  <path d="M136 280 C145 304 185 304 194 280 C188 288 179 294 165 294 C151 294 142 288 136 280 Z" fill="#1D514C" stroke="#2F7E75" stroke-width="1" />
+
+  <!-- Blazer lapels -->
+  <path d="M120 282 L103 324 L119 336 L109 348 L158 444 L164 434 L132 282 Z" fill="url(#aqil-lapel)" />
+  <path d="M210 282 L227 324 L211 336 L221 348 L172 444 L166 434 L198 282 Z" fill="url(#aqil-lapel)" />
+
+  <!-- Ears -->
+  <path d="M119 169 C112 167 110 183 114 194 C117 201 122 203 124 198 Z" fill="#C9926E" />
+  <path d="M211 169 C218 167 220 183 216 194 C213 201 208 203 206 198 Z" fill="#C9926E" />
+
+  <!-- Head & clean-cut jawline -->
+  <path d="M120 156 C120 116 139 99 165 99 C191 99 210 116 210 156 C210 194 199 224 184 237 C175 245 155 245 146 237 C131 224 120 194 120 156 Z" fill="url(#aqil-skin)" />
+
+  <!-- Subtle 5-o'clock shadow jawline polish -->
+  <path d="M123 186 C126 214 137 234 148 240 C157 245 173 245 182 240 C193 234 204 214 207 186 C203 204 192 224 165 227 C138 224 127 204 123 186 Z" fill="#3B2E29" opacity="0.14" />
+
+  <!-- Clean-cut styled dark hair with subtle side part -->
+  <path d="M117 162 C115 126 128 89 164 86 C192 84 213 102 214 134 C215 147 213 157 210 165 C207 143 199 124 182 119 C165 114 148 119 135 126 C125 132 121 146 117 162 Z" fill="#1A1B1F" />
+  <path d="M142 96 C158 92 184 96 198 110" stroke="#363942" stroke-width="2.6" stroke-linecap="round" opacity="0.5" />
+
+  <!-- Brows & poised warm gaze -->
+  <path d="M135 151 Q146 146 156 150" stroke="#1E1A19" stroke-width="2.8" stroke-linecap="round" />
+  <path d="M174 150 Q184 146 195 151" stroke="#1E1A19" stroke-width="2.8" stroke-linecap="round" />
+  <ellipse cx="146" cy="163" rx="5.1" ry="3.1" fill="#FFFFFF" opacity="0.92" />
+  <ellipse cx="184" cy="163" rx="5.1" ry="3.1" fill="#FFFFFF" opacity="0.92" />
+  <circle cx="146.5" cy="163" r="2.6" fill="#231D1B" />
+  <circle cx="184.5" cy="163" r="2.6" fill="#231D1B" />
+  <circle cx="147.4" cy="162.2" r="0.8" fill="#FFFFFF" />
+  <circle cx="185.4" cy="162.2" r="0.8" fill="#FFFFFF" />
+
+  <!-- Nose & friendly smile -->
+  <path d="M165 160 L163 185 C163 188 167 190 170 188" stroke="#AB7453" stroke-width="2" stroke-linecap="round" />
+  <path d="M149 209 Q165 220 181 209" stroke="#92583F" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M153 211 Q165 217 177 211" stroke="#FAF6F0" stroke-width="1.8" stroke-linecap="round" opacity="0.9" />
+</svg>

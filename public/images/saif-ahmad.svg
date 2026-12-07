@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 450" fill="none">
+  <defs>
+    <radialGradient id="saif-bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#F6F2EA" />
+      <stop offset="65%" stop-color="#EAE3D6" />
+      <stop offset="100%" stop-color="#DDD4C3" />
+    </radialGradient>
+    <linearGradient id="saif-skin" x1="165" y1="108" x2="165" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9A784" />
+      <stop offset="100%" stop-color="#BF8965" />
+    </linearGradient>
+    <linearGradient id="saif-neck" x1="165" y1="226" x2="165" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#AF7956" />
+      <stop offset="100%" stop-color="#C99672" />
+    </linearGradient>
+    <linearGradient id="saif-suit" x1="165" y1="265" x2="165" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132542" />
+      <stop offset="100%" stop-color="#0C1E37" />
+    </linearGradient>
+    <linearGradient id="saif-lapel" x1="120" y1="275" x2="195" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A3256" />
+      <stop offset="100%" stop-color="#0E213D" />
+    </linearGradient>
+    <linearGradient id="saif-shirt" x1="165" y1="270" x2="165" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7" />
+      <stop offset="100%" stop-color="#EBE6DC" />
+    </linearGradient>
+  </defs>
+
+  <rect width="330" height="450" fill="url(#saif-bg)" />
+
+  <!-- Subtle architectural & neural accent lines -->
+  <g opacity="0.22">
+    <path d="M24 98 L94 62 L168 92 M94 62 L126 24 M254 46 L298 96 L246 138" stroke="#DBB568" stroke-width="1.1" />
+    <circle cx="94" cy="62" r="2.8" fill="#DBB568" />
+    <circle cx="24" cy="98" r="2.2" fill="#0C1E37" />
+    <circle cx="298" cy="96" r="2.6" fill="#DBB568" />
+    <circle cx="254" cy="46" r="2.2" fill="#0C1E37" />
+  </g>
+
+  <!-- Shoulders & tailored charcoal-navy blazer -->
+  <path d="M26 450 C32 356 64 298 118 282 L165 292 L212 282 C266 298 298 356 304 450 Z" fill="url(#saif-suit)" />
+
+  <!-- Crisp warm-white collared shirt -->
+  <path d="M126 280 L165 426 L204 280 C188 273 142 273 126 280 Z" fill="url(#saif-shirt)" />
+  <path d="M165 322 L165 426" stroke="#DED7C8" stroke-width="1.2" />
+
+  <!-- Neck & jaw shadow -->
+  <path d="M139 224 L139 282 C139 298 150 308 165 308 C180 308 191 298 191 282 L191 224 Z" fill="url(#saif-neck)" />
+  <path d="M139 235 C148 250 182 250 191 235 L191 255 C176 264 154 264 139 255 Z" fill="#9E6A49" opacity="0.55" />
+
+  <!-- Shirt collar flaps -->
+  <path d="M136 274 L124 296 L151 318 L161 298 Z" fill="#FAF7F0" stroke="#DDD5C6" stroke-width="0.9" />
+  <path d="M194 274 L206 296 L179 318 L169 298 Z" fill="#FAF7F0" stroke="#DDD5C6" stroke-width="0.9" />
+
+  <!-- Blazer lapels & gold pocket square accent -->
+  <path d="M118 282 L100 322 L117 334 L106 346 L160 442 L165 430 L132 280 Z" fill="url(#saif-lapel)" />
+  <path d="M212 282 L230 322 L213 334 L224 346 L170 442 L165 430 L198 280 Z" fill="url(#saif-lapel)" />
+  <path d="M223 367 L256 361 L252 371 L226 376 Z" fill="#DBB568" opacity="0.92" />
+  <path d="M224 375 L254 370" stroke="#081426" stroke-width="2" />
+
+  <!-- Ears -->
+  <path d="M116 170 C108 168 106 184 111 196 C114 203 119 205 122 200 Z" fill="#C48D68" />
+  <path d="M214 170 C222 168 224 184 219 196 C216 203 211 205 208 200 Z" fill="#C48D68" />
+
+  <!-- Head & jawline -->
+  <path d="M117 158 C117 116 138 98 165 98 C192 98 213 116 213 158 C213 196 202 225 186 239 C176 247 154 247 144 239 C128 225 117 196 117 158 Z" fill="url(#saif-skin)" />
+
+  <!-- Lightly trimmed beard & mustache contour -->
+  <path d="M118 182 C121 214 134 236 146 243 C156 249 174 249 184 243 C196 236 209 214 212 182 C209 196 203 206 196 210 C186 216 178 213 165 213 C152 213 144 216 134 210 C127 206 121 196 118 182 Z" fill="#2A2422" opacity="0.46" />
+  <path d="M148 205 C156 200 174 200 182 205 C177 209 153 209 148 205 Z" fill="#241E1C" opacity="0.52" />
+
+  <!-- Neat short dark hair -->
+  <path d="M114 166 C112 132 124 94 156 88 C178 84 206 94 215 126 C219 141 217 156 214 168 C211 144 202 127 187 121 C171 115 151 119 136 128 C124 135 119 149 114 166 Z" fill="#1C1B1E" />
+  <path d="M132 114 C152 103 182 104 200 116" stroke="#323035" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+
+  <!-- Brows & warm expression -->
+  <path d="M134 152 Q146 147 157 151" stroke="#1E1A19" stroke-width="3" stroke-linecap="round" />
+  <path d="M173 151 Q184 147 196 152" stroke="#1E1A19" stroke-width="3" stroke-linecap="round" />
+  <ellipse cx="146" cy="164" rx="5.2" ry="3.2" fill="#FFFFFF" opacity="0.9" />
+  <ellipse cx="184" cy="164" rx="5.2" ry="3.2" fill="#FFFFFF" opacity="0.9" />
+  <circle cx="146.5" cy="164" r="2.7" fill="#241E1C" />
+  <circle cx="184.5" cy="164" r="2.7" fill="#241E1C" />
+  <circle cx="147.4" cy="163.2" r="0.8" fill="#FFFFFF" />
+  <circle cx="185.4" cy="163.2" r="0.8" fill="#FFFFFF" />
+
+  <!-- Nose & warm smile -->
+  <path d="M165 162 L162 187 C162 190 166 192 170 190" stroke="#A6704F" stroke-width="2" stroke-linecap="round" />
+  <path d="M150 212 Q165 221 180 212" stroke="#8E543B" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M154 214 Q165 219 176 214" stroke="#F8F3EC" stroke-width="1.6" stroke-linecap="round" opacity="0.85" />
+</svg>

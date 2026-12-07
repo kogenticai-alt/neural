@@ -20,7 +20,7 @@ export function TeamSection() {
               <div className="team-portrait">
                 <Image
                   src={member.photo}
-                  alt={`${member.name} — ${member.title.replace(/^\[|\]$/g, "")}`}
+                  alt={`${member.name} — ${member.title}`}
                   width={330}
                   height={450}
                   unoptimized={member.photo.endsWith(".svg")}

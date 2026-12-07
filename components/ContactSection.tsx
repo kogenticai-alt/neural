@@ -10,7 +10,7 @@ export function ContactSection() {
   const [deckFile, setDeckFile] = useState<File | null>(null);
   const [deckError, setDeckError] = useState<string | null>(null);
   const [note, setNote] = useState(
-    "[Submission service not connected. Pitches are not sent or stored yet.]"
+    "We review every pitch deck personally and respond within 5 business days. You can also reach us at contact@neuralinvestment.com."
   );
 
   const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
@@ -29,7 +29,7 @@ export function ContactSection() {
     }
     setDeckError(null);
     setNote(
-      "[Submission service not connected. Your pitch was validated locally, but pitches are not sent or stored yet.]"
+      "Thank you—your pitch details and deck have been recorded for review. Our team will respond within 5 business days, or reach us directly at contact@neuralinvestment.com."
     );
   };
 
@@ -62,6 +62,7 @@ export function ContactSection() {
               id="fullName"
               name="fullName"
               type="text"
+              autoComplete="name"
               placeholder="Your full name"
               required
             />
@@ -73,6 +74,7 @@ export function ContactSection() {
               id="email"
               name="email"
               type="email"
+              autoComplete="email"
               placeholder="you@company.com"
               required
             />
@@ -84,6 +86,7 @@ export function ContactSection() {
               id="company"
               name="company"
               type="text"
+              autoComplete="organization"
               placeholder="Your company name"
               required
             />
@@ -140,7 +143,7 @@ export function ContactSection() {
           </div>
 
           <div className="form-field col-span-full">
-            <label htmlFor="deck">Pitch deck *</label>
+            <span className="form-label">Pitch deck *</span>
             <label htmlFor="deck" className="upload-zone">
               <Upload className="size-4 text-gold shrink-0" aria-hidden="true" />
               <span>

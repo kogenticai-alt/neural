@@ -56,7 +56,7 @@ export function CriteriaAndProcessSection() {
           <p className="timeline-note">
             <Clock3 className="size-3.5 shrink-0" aria-hidden="true" />
             <span>
-              Typical timeline: [X–X weeks], depending on the business.
+              Typical timeline: 4–8 weeks, depending on the business.
             </span>
           </p>
         </div>

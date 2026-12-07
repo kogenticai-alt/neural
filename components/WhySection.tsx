@@ -30,14 +30,42 @@ export function WhySection() {
           </a>
         </div>
 
-        <div>
-          <Image
-            src="/images/neural-founders.webp"
-            alt="Illustrative photograph of diverse founders collaborating in a bright office"
-            width={1448}
-            height={1086}
-            className="why-photo"
-          />
+        <div className="why-media">
+          <div className="why-frame-accent" aria-hidden="true" />
+          <div className="why-frame-dots" aria-hidden="true" />
+
+          <div className="why-frame">
+            <div className="why-photo-stage">
+              <Image
+                src="/images/neural-founders.webp"
+                alt="Diverse founders collaborating in a bright Northern Virginia office"
+                width={1448}
+                height={1086}
+                className="why-photo"
+              />
+              <div className="why-photo-scrim" aria-hidden="true" />
+
+              <div className="why-badge">
+                <span className="why-badge-dot" aria-hidden="true" />
+                <span>Virginia · Operator-Led Capital</span>
+              </div>
+            </div>
+
+            <div className="why-float-card">
+              <div className="why-metric">
+                <strong>$5–10M</strong>
+                <span>Target revenue</span>
+              </div>
+              <div className="why-metric">
+                <strong>Hands-on</strong>
+                <span>Operator support</span>
+              </div>
+              <div className="why-metric">
+                <strong>Long-term</strong>
+                <span>Patient capital</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

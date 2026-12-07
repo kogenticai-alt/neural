@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, X } from "lucide-react";
 import {
@@ -40,15 +41,14 @@ export function PortfolioSection() {
           {PORTFOLIO_COMPANIES.map((company) => (
             <article key={company.id} className="portfolio-card">
               <div className="portfolio-logo-wrap">
-                <div
-                  className={`company-logo${
-                    company.logoColor === "teal" ? " sale" : ""
-                  }`}
-                >
-                  <span className="text-gold">{company.logoFirstChar}</span>
-                  {company.logoRest}
-                  <small>[Logo placeholder]</small>
-                </div>
+                <Image
+                  src={company.logo}
+                  alt={`${company.name} logo`}
+                  width={220}
+                  height={64}
+                  unoptimized={company.logo.endsWith(".svg")}
+                  className="portfolio-logo-img"
+                />
               </div>
 
               <div className="portfolio-body">

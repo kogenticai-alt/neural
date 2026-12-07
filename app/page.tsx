@@ -4,6 +4,7 @@ import { CriteriaAndProcessSection } from "@/components/CriteriaAndProcessSectio
 import { FaqSection } from "@/components/FaqSection";
 import { HeroSection } from "@/components/HeroSection";
 import { PortfolioSection } from "@/components/PortfolioSection";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SupportSection } from "@/components/SupportSection";
@@ -30,6 +31,7 @@ export default function HomePage() {
         <ContactSection />
       </main>
       <SiteFooter />
+      <ScrollToTop />
     </>
   );
 }

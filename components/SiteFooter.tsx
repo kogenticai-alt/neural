@@ -82,10 +82,13 @@ export function SiteFooter() {
               <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
               Virginia, USA
             </span>
-            <span>
+            <a
+              href="mailto:contact@neuralinvestment.com"
+              className="inline-flex items-center gap-1.5 hover:text-on-dark transition-colors"
+            >
               <Mail className="size-3.5 shrink-0" aria-hidden="true" />
-              [Contact email]
-            </span>
+              contact@neuralinvestment.com
+            </a>
           </div>
         </div>
       </div>
